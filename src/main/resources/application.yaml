@@ -10,11 +10,10 @@ spring:
     driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
     username: user
     password: pass
+    hikari:
+      maximum-pool-size: 5
+      connection-timeout: 30000
 
   sql:
     init:
       mode: never
-
-  hikari:
-    maximum-pool-size: 5
-    connection-timeout: 30000
