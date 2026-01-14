@@ -3,7 +3,7 @@ version: "3.8"
 services:
   clickhouse:
     image: clickhouse/clickhouse-server:latest
-    container_name: clickhouse-lab3
+    container_name: clickhouse-lab3-report
     ports:
       - "8126:8123"   # HTTP API
       - "9006:9000"   # Native port
