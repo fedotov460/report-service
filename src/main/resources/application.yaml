@@ -1,3 +1,16 @@
+server:
+  port: 8092
+
 spring:
   application:
     name: report-service
+
+  datasource:
+    datasource:
+      url: jdbc:clickhouse://localhost:8126/db
+      driver-class-name: com.clickhouse.jdbc.ClickHouseDriver
+      username: user
+      password: pass
+    hikari:
+      maximum-pool-size: 5
+      connection-timeout: 30000
